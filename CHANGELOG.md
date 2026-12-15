@@ -1,5 +1,19 @@
 # Changelog
 
+## v2.0.1-261122 (2026-12-15)
+
+<!-- Release notes generated using configuration in .github/release.yml at main -->
+
+## What's Changed
+### 👷 CI/CD
+* Bump markdownlint-cli to version 0.50.1 and update CI runners by @bybatkhuu in https://github.com/bybatkhuu/sidecar-cron/pull/5
+### 💬 Other
+* build(deps): bump https://github.com/igorshubovych/markdownlint-cli from v0.50.0 to 0.50.1 by @dependabot[bot] in https://github.com/bybatkhuu/sidecar-cron/pull/4
+* build(deps): bump https://github.com/psf/black from 26.10.1 to 26.12.0 by @dependabot[bot] in https://github.com/bybatkhuu/sidecar-cron/pull/6
+
+
+**Full Changelog**: https://github.com/bybatkhuu/sidecar-cron/compare/v1.0.1-261121...v2.0.1-261122
+
 ## v1.0.1-261121 (2026-11-21)
 
 <!-- Release notes generated using configuration in .github/release.yml at v1.0.1-261121 -->
