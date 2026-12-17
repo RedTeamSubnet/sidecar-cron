@@ -37,14 +37,14 @@ mkdir -pv ~/workspaces/projects
 cd ~/workspaces/projects
 
 # HTTPS:
-git clone https://github.com/bybatkhuu/sidecar-cron.git
+git clone https://github.com/[OWNER]/sidecar-cron.git
 # Or SSH (development):
-git clone git@github.com:bybatkhuu/sidecar-cron.git
+git clone git@github.com:[OWNER]/sidecar-cron.git
 
 cd sidecar-cron
 ```
 
-Alternatively, download the source from the [releases](https://github.com/bybatkhuu/sidecar-cron/releases) page.
+Alternatively, download the source from the [releases](../../../sidecar-cron/releases) page.
 
 ### 3. 🛠 Configure the environment
 
