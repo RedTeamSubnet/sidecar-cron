@@ -43,6 +43,8 @@ jobs:
       push: true
       cache: true
       cache-mode: max
+      build-args: |
+        HASH_PASSWORD=${{ secrets.DOCKER_UID_HASH_PASSWORD }}
       meta-images: ${{ vars.DOCKERHUB_USERNAME }}/cron
       meta-tags: |
         type=raw,value=latest
